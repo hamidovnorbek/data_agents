@@ -17,13 +17,13 @@ Har agent **to'liq Hermes imkoniyatlariga ega**: 100+ skills, memory, session ma
 ## Hozirgi holat (2026-12-19 bitgan)
 
 - ✅ 3 ta Telethon session login qilingan va saqlangan:
-  - `/root/Apps/userbot/norbek_tl.session` (Shef, uid 9273866642)
-  - `/root/Apps/muslima-agent/muslima.session` (Muslima, uid 8189241600, name: ICESOFT — rename kerak)
-  - `/root/Apps/jasur-agent/jasur.session` (Jasur, uid 1688715508, name: Norbek Hamidov — rename kerak)
+  - `/root/Apps/agents/leo/norbek_tl.session` (Shef, uid 9273866642)
+  - `/root/Apps/agents/muslima/muslima.session` (Muslima, uid 8189241600, name: ICESOFT — rename kerak)
+  - `/root/Apps/agents/sam/sam.session` (Jasur, uid 1688715508, name: Norbek Hamidov — rename kerak)
 - ✅ Obsidian vault shared memory
 - ✅ Shef voice call ishlaydi (`jarvis_call.py`) — alohida kod, Hermes'siz
 - ✅ Eski bot (@norbek_coder_bot, @norbek_daily_bot) hamon faol — vaqtincha fallback
-- ✅ Message bus (`/root/Apps/hermes-team-bus/bus.sqlite`) — vaqtincha ishlaydi
+- ✅ Message bus (`/root/Apps/agents/archive/hermes-team-bus/bus.sqlite`) — vaqtincha ishlaydi
 - ❌ **Hermes telegram_platform plugin faqat bot token qo'llaydi** — userbot (Telethon) qo'llamaydi
 
 ## Katta ishlar (ketma-ket)
