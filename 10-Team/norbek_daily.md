@@ -4,7 +4,7 @@
 **Egasi:** Norbek
 **Rahbari:** Hermes (Tier-1)
 **Model:** claude-opus-4-7
-**Bot:** @norbek_daily_bot (yaratiladi)
+**Telegram:** @icesoft_uz (Muslima, userbot; eski @norbek_daily_bot o'chirilgan)
 
 ## Shaxsiyat
 

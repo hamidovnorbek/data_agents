@@ -112,7 +112,7 @@ Agent noaniqlikda — **yuqori darajaga** chiqaradi (shubhada so'raydi).
 
 ## Keyingi qadamlar
 
-- [ ] 2 ta bot yaratish (BotFather) — @norbek_coder_bot, @norbek_daily_bot
+- [x] Agentlar userbotga ko'chirildi (2026-12-19): Leo +998200343369, Sam @khmdv404, Muslima @icesoft_uz
 - [ ] Team telegram guruhi, chat_id Hermes'ga yetkazish
 - [ ] Hermes profile `coder` va `daily` ishga tushurish
 - [ ] Obsidian MacBook'da ulanish (SSHFS yoki git sync)
